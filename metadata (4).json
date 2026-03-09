@@ -1,0 +1,5 @@
+{
+  "name": "Madness Predictor",
+  "description": "Generate March Madness brackets using AP Poll and KenPom projections influenced by your custom insights.",
+  "requestFramePermissions": []
+}

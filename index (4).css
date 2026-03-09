@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-sans antialiased;
+  }
+}
+
+.bracket-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  min-width: 1200px;
+}
+
+.round-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.matchup-card {
+  @apply bg-zinc-900 border border-zinc-800 rounded-lg p-2 my-2 transition-all hover:border-emerald-500/50;
+}
+
+.team-row {
+  @apply flex justify-between items-center py-1 px-2 rounded;
+}
+
+.team-row.winner {
+  @apply bg-emerald-500/10 text-emerald-400 font-bold;
+}
+
+.seed {
+  @apply text-[10px] font-mono opacity-50 mr-2;
+}
